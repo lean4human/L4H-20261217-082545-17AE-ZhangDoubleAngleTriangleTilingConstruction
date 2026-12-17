@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-082545-17AE-ZhangDoubleAngleTriangleTilingConstruction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "85797254e18d2eb9d41af50e4fe830911aa17417f408ab25e0c8d793502b7771",
+      "source": {
+        "revision": "15aeeb34c00779109a2fdc58ac9873a79d308e4f",
+        "path": "README.md",
+        "sha256": "fb92692db07f6a9a65b79afb012d0173d094842fdc665803b60985f278576c58",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Printed and PDF page 9, Section 4, Theorem 7 and Figure 8. The construction combines the two tiling families from Proposition 6 on pages 7–9.",
+        "prior_credit": "Yan X Zhang states the full threshold in Theorem 7. Figure 8 combines the two Proposition 6 constructions with a tiled parallelogram. Figure 7 uses a positive trapezoid length for the displayed ordering of the tile sides. For the reversed ordering, swapping the sides changes one generator in the Figure 8 argument. The written argument therefore leaves that portion of the stated range unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $m>bc-c-b$, there exists a triangle with angles $2\\alpha$, $2\\beta$, and $\\alpha+\\beta$ that can be tiled by exactly $(b+2a)(a+2b)m^2$ congruent copies of the tile described below.",
+          "title": "Zhang’s tiling threshold for double-angle triangles",
+          "value": "This target tests whether the tiling counts claimed in Theorem 7 are attainable above the stated threshold for both orders of the two shorter tile sides."
+        },
+        "zh": {
+          "statement": "对每个满足 $m>bc-c-b$ 的整数 $m$，都存在一个内角分别为 $2\\alpha$、$2\\beta$ 和 $\\alpha+\\beta$ 的三角形，恰好可由下述铺块的 $(b+2a)(a+2b)m^2$ 个全等副本铺满。",
+          "title": "Zhang 给出的倍角三角形铺砌门槛",
+          "value": "该目标检验定理 7 给出的铺块数在两条短边的两种排列下，能否在所述门槛以上实现。"
+        }
+      }
+    }
+  }
 }
